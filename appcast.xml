@@ -5,19 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Claude Island</title>
         <item>
             <title>1.2</title>
-            <pubDate>Tue, 29 Dec 2026 18:24:54 +0200</pubDate>
-            <sparkle:version>2</sparkle:version>
+            <pubDate>Tue, 29 Dec 2026 19:40:50 +0200</pubDate>
+            <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.3</sparkle:minimumSystemVersion>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## Что нового
 
+- Одна версия для macOS 26 и новее: приложение само понимает, на какой системе работает
+- На macOS 26 при первом запуске можно выбрать, где показывать остров: в строке меню или у чёлки. Поменять — в меню → «Где показывать»
 - Обновления теперь приходят сами: остров проверяет новую версию при запуске и раз в день, ставишь ты одной кнопкой
-- На Mac с чёлкой можно выбрать, где показывать остров: в строке меню или у чёлки (версия для macOS 26)
 ]]></description>
-            <enclosure url="https://github.com/esgvio/ClaudeIsland/releases/download/v1.2-build.2/ClaudeIsland-1.2-2-macos27.3.zip" length="2628285" type="application/octet-stream" sparkle:edSignature="CKVxCa7Ws6eoQVRGeBmTbrW4+kE1hz0pVwEJNFl6aoCDrK7+4oUhe3uZ0Stjdg5N6lHjKHCN9LjciWTjHJ5ZAw=="></enclosure>
+            <enclosure url="https://github.com/esgvio/ClaudeIsland/releases/download/v1.2-build.3/ClaudeIsland-1.2-3.zip" length="5815256" type="application/octet-stream" sparkle:edSignature="6Eta21CWL+5M8SnCagNsxM72Casf/JpClN0Td6ldpZnMsqSmAcNR/Ox2Eg6l/5iMou3O6j2wyF52dN4ERX4cDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6YV4nCcPHZOwREu4G2oPthADtVOguKJOzu9Kw1j+BIVM6MWJ7ojl3MNHSRhIvW8NOxhyzFphoDHUdPpxyoMzAw==
-length: 1549
+edSignature: K0e9eUSQXtP/TjdhV46tUeZ7WGeYmgw+qx7jnpcB/LRSsrHz3jtv9zO2xuHJ0xioidtuuZK7wLDMAQa35BUVAw==
+length: 1753
 -->
