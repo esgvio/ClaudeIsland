@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Claude Island</title>
+        <item>
+            <title>1.2</title>
+            <pubDate>Tue, 29 Dec 2026 18:24:43 +0200</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Что нового
+
+- Обновления теперь приходят сами: остров проверяет новую версию при запуске и раз в день, ставишь ты одной кнопкой
+- На Mac с чёлкой можно выбрать, где показывать остров: в строке меню или у чёлки (версия для macOS 26)
+]]></description>
+            <enclosure url="https://github.com/esgvio/ClaudeIsland/releases/download/v1.2-build.2/ClaudeIsland-1.2-2-macos26.zip" length="3282275" type="application/octet-stream" sparkle:edSignature="HgxjtL5E3RV3suWfaUAW2cXOo1b5lXgA+ctclFGz9OjAQc9wlD1AlMKdC+eevIej7HgOD5156m9xL9gvb2cDDw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 4nk4p7nc49Pos1W9ZItxIPH0mhZPE1Bxz+gsgdi6pHdhARoG7H777segkMKSY2O+whM/8Zl3qYAS457R8eowDw==
+length: 1547
+-->
