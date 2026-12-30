@@ -4,21 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Claude Island</title>
         <item>
-            <title>1.3</title>
-            <pubDate>Wed, 30 Dec 2026 16:28:35 +0200</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <title>1.3.1</title>
+            <pubDate>Wed, 30 Dec 2026 17:19:25 +0200</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## What's new
 
-- Settings now live inside the island: click the gear in the panel. The separate menu bar icon is gone
-- English is here. The island follows your system language, and you can switch it in Settings
-- Fixed connection problems on Macs where the island was installed for the first time
+- Fixed a false warning that a working connection was stuck
 ]]></description>
-            <enclosure url="https://github.com/esgvio/ClaudeIsland/releases/download/v1.3-build.4/ClaudeIsland.dmg" length="7711025" type="application/octet-stream" sparkle:edSignature="vM+oXAtKgIfAbhkmWscYDAV4IjJ9LRl0GP58VFDOpy6jX9jOsWYIW3Y03Gh9y2uUGv6Z0T6r153loRRQIo5oAA=="></enclosure>
+            <enclosure url="https://github.com/esgvio/ClaudeIsland/releases/download/v1.3.1-build.5/ClaudeIsland.dmg" length="7714903" type="application/octet-stream" sparkle:edSignature="FI3N05MlIl2PPj/bL7P3GByyWI8XJ0R8IiKqgn4wv63XTV2dyF7DVwlsC/7Y93aA/yUA0pPQfUXWjm1eyb/EAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RXy24D1wijRgqSlDM2SyB8KMxjgP/0gb96NGM7/coL7s8tsan51sdlcUrcaMqJrhjQCI2QilCQuKZ/PHHFhCDg==
-length: 1424
+edSignature: Qn/IQ+cC2l1E1bKTwBfjtib1LjiQTq6XS5F3ooxGlUi0TZr100cP3HTdtH4RnMR2BoJrOBDOU7NX7GLmllkkAw==
+length: 1207
 -->
